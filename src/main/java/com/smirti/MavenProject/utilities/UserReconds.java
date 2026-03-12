@@ -34,7 +34,7 @@ public class UserReconds {
                         System.out.println("Error retrieving users.");
 
                     } else if (users.isEmpty()) {
-                        System.out.println("No users found");
+                        System.out.println("No user found");
 
                     }else{
                         for(UserDetail us : users)
