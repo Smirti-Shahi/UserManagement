@@ -19,7 +19,7 @@ public class UserReconds {
         while(true){
             System.out.println("---User Menu---");
             System.out.println("1. View All Users");
-            System.out.println("2, Add an User");
+            System.out.println("2. Add an User");
             System.out.println("3. Update User Name and Address");
             System.out.println("4. Delete User");
             System.out.println("5. Exist");
