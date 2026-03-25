@@ -4,7 +4,7 @@ import java.sql.*;
 
 public class DBconfig {
 
-private static final String DB_Name="userApp";
+private static final String DB_Name="userDemo";
 private static final String URL ="jdbc:mysql://localhost:3306/"+DB_Name;
 private static final String BASE_URL="jdbc:mysql://localhost:3306";
 private static final String USERNAME ="root";
@@ -30,7 +30,7 @@ public static void initializedDatabase(){
         System.out.println("Database and table ready");
     }catch(SQLException e){
 
-        System.out.println("BD error: "+ e.getMessage());
+        System.out.println("BD  error: "+ e.getMessage());
 
 
 
